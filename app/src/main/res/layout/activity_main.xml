@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -70,6 +71,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="÷"
+                android:textColor="@color/white"
                 android:layout_margin="4dp"
                 android:backgroundTint="#232F72"/>
 
@@ -118,6 +120,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="X"
+                android:textColor="@color/white"
                 android:layout_margin="4dp"
                 android:backgroundTint="#232F72"/>/>
 
@@ -167,6 +170,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="-"
+                android:textColor="@color/white"
                 android:layout_margin="4dp"
                 android:backgroundTint="#232F72"/>/>
 
@@ -216,6 +220,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="+"
+                android:textColor="@color/white"
                 android:layout_margin="4dp"
                 android:backgroundTint="#232F72"/>
 
@@ -233,7 +238,7 @@
 
             <!--แถวปุ่ม-->
             <Button
-                android:id="@+id/btnAc"
+                android:id="@+id/btnMP"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -263,6 +268,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="="
+                android:textColor="@color/white"
                 android:layout_margin="4dp"
                 android:backgroundTint="#232F72"/>/>
 
