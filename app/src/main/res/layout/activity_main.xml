@@ -122,7 +122,7 @@
                 android:text="X"
                 android:textColor="@color/white"
                 android:layout_margin="4dp"
-                android:backgroundTint="#232F72"/>/>
+                android:backgroundTint="#232F72"/>
 
 
 
